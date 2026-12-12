@@ -1,0 +1,21 @@
+{
+  "name": "prova-produtos",
+  "version": "1.0.0",
+  "description": "Prova prática de testes de integração com Express, Sequelize e Vitest (cadastro de produtos)",
+  "main": "index.js",
+  "scripts": {
+    "dev": "nodemon index.js",
+    "test": "node ./scripts/testeComNota.js",
+    "test:vitest": "node --env-file=.env.test ./node_modules/vitest/vitest.mjs run"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "mysql2": "^3.24.6",
+    "sequelize": "^6.37.8",
+    "supertest": "^7.3.2",
+    "vitest": "^5.1.2"
+  },
+  "devDependencies": { "nodemon": "^3.1.14" },
+  "type": "module"
+}
